@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/clock.svg", "destination": "/api/clock" }
+  ]
+}
